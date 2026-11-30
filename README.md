@@ -5,6 +5,8 @@
 
 # Introduction 👋
 
+> **Outdated project.** NightPack is built on Webpack 4 and is no longer maintained. It has been superseded by **NightCSS**, a design system in a single CSS file: **https://github.com/nightrunner91/nightcss** (docs: https://nightrunner91.github.io/nightcss/). The repository is preserved as a historical artifact.
+
 NightPack is a development framework based on [Webpack 4.x](https://webpack.js.org/). This is a child of [NightVue](https://github.com/nightrunner91/nightvue) project that inherited its main principles. It is made for developers who don't need Vue.js functionality.
 
 While many other frameworks offer ready-to-use UI solutions, NightPack gives you the maximum freedom to develop your own web interfaces. The ideological basis of the framework is the most useful utilities from [Bootstrap 4.x](https://getbootstrap.com/docs/4.6/getting-started/introduction/), many of which have been improved. NightPack uses best practices from [Material Design 2](https://material.io/) throughout. The framework is powered by [Webpack CLI 3.x](https://webpack.js.org/api/cli/), one of the most convenient tools for developing modern websites.
